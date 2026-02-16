@@ -1,0 +1,127 @@
+import { StyleSheet } from 'react-native';
+
+export const COLORS = {
+  background: '#FFFEF0',
+  card: '#FFFFFF',
+  accent: '#FF6B6B',
+  black: '#000000',
+  text: '#000000',
+  textSecondary: '#333333',
+  border: '#000000',
+  success: '#4CAF50',
+  error: '#F44336',
+  white: '#FFFFFF',
+};
+
+export const SPACING = {
+  xs: 4,
+  sm: 8,
+  md: 12,
+  lg: 16,
+  xl: 24,
+  xxl: 32,
+};
+
+export const FONTS = {
+  regular: 'Archivo-Regular',
+  medium: 'Archivo-Medium',
+  bold: 'Archivo-Bold',
+};
+
+export const globalStyles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: COLORS.background,
+  },
+  card: {
+    backgroundColor: COLORS.card,
+    borderWidth: 4,
+    borderColor: COLORS.border,
+    borderRadius: 12,
+    padding: SPACING.lg,
+    marginHorizontal: SPACING.lg,
+    marginVertical: SPACING.md,
+    shadowColor: COLORS.black,
+    shadowOffset: { width: 8, height: 8 },
+    shadowOpacity: 1,
+    shadowRadius: 0,
+    elevation: 8,
+  },
+  button: {
+    backgroundColor: COLORS.accent,
+    borderWidth: 4,
+    borderColor: COLORS.border,
+    borderRadius: 8,
+    paddingVertical: SPACING.md,
+    paddingHorizontal: SPACING.lg,
+    alignItems: 'center',
+    justifyContent: 'center',
+    shadowColor: COLORS.black,
+    shadowOffset: { width: 4, height: 4 },
+    shadowOpacity: 1,
+    shadowRadius: 0,
+    elevation: 4,
+  },
+  buttonText: {
+    fontFamily: FONTS.bold,
+    fontSize: 16,
+    color: COLORS.black,
+    textTransform: 'uppercase',
+  },
+  title: {
+    fontFamily: FONTS.bold,
+    fontSize: 28,
+    color: COLORS.text,
+    marginBottom: SPACING.lg,
+  },
+  subtitle: {
+    fontFamily: FONTS.medium,
+    fontSize: 18,
+    color: COLORS.textSecondary,
+    marginBottom: SPACING.md,
+  },
+  input: {
+    backgroundColor: COLORS.white,
+    borderWidth: 3,
+    borderColor: COLORS.border,
+    borderRadius: 8,
+    padding: SPACING.md,
+    fontFamily: FONTS.regular,
+    fontSize: 16,
+    color: COLORS.text,
+  },
+  inputLabel: {
+    fontFamily: FONTS.bold,
+    fontSize: 14,
+    color: COLORS.text,
+    marginBottom: SPACING.sm,
+    textTransform: 'uppercase',
+  },
+  row: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  center: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  fab: {
+    position: 'absolute',
+    right: SPACING.lg,
+    bottom: SPACING.xl,
+    width: 64,
+    height: 64,
+    borderRadius: 32,
+    backgroundColor: COLORS.accent,
+    borderWidth: 4,
+    borderColor: COLORS.border,
+    justifyContent: 'center',
+    alignItems: 'center',
+    shadowColor: COLORS.black,
+    shadowOffset: { width: 6, height: 6 },
+    shadowOpacity: 1,
+    shadowRadius: 0,
+    elevation: 6,
+  },
+});
